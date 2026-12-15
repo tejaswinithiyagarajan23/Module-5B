@@ -34,3 +34,4 @@ print("\nIndices where x >= y:", indices)
 <img width="737" height="226" alt="image" src="https://github.com/user-attachments/assets/6ff276da-951c-4c3e-9a32-4d5bd9a9c212" />
 
 ## Result
+The Python program using NumPy successfully compared the corresponding elements of arrays x and y and printed the indices [1, 2, 4] where the elements of x are greater than or equal to those in y.
